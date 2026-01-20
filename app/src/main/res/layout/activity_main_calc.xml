@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@drawable/wp_awan"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60sp"
+        android:text="KALKULATOR"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:background="@color/white"
+        android:fontFamily="sans-serif-black"
+        android:textSize="30sp"
+        android:textColor="@color/blue"
+        />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp">
+
+        <TextView
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/blue"
+            android:text="Bilangan Pertama"
+            android:background="@color/white"
+            android:gravity="center"
+            android:fontFamily="sans-serif-black"/>
+
+        <EditText
+            android:id="@+id/num1"
+            android:layout_width="350dp"
+            android:layout_height="50dp"
+            android:hint="Masukkan Bilangan Pertama.."
+            android:textSize="15sp"
+            android:textColorHint="@color/white"
+            android:layout_gravity="center"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center">
+
+        <TextView
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/blue"
+            android:text="Bilangan Kedua"
+            android:background="@color/white"
+            android:gravity="center"
+            android:fontFamily="sans-serif-black"/>
+
+        <EditText
+            android:id="@+id/num2"
+            android:layout_width="350dp"
+            android:layout_height="50dp"
+            android:hint="Masukkan Bilangan Kedua.."
+            android:textSize="15sp"
+            android:textColorHint="@color/white"
+            android:layout_gravity="center"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="350dp"
+        android:layout_height="120dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp">
+
+        <Button
+            android:id="@+id/btnTambah"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            app:cornerRadius="0dp"
+            android:backgroundTint="@color/white"
+            android:text="+"
+            android:textColor="@color/blue"
+            android:textSize="70dp"
+            android:layout_gravity="left"
+            android:fontFamily="sans-serif-black"
+            />
+        <Button
+            android:id="@+id/btnKrg"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            app:cornerRadius="0dp"
+            android:backgroundTint="@color/white"
+            android:text="-"
+            android:textColor="@color/blue"
+            android:textSize="70dp"
+            android:layout_marginStart="30dp"
+            android:fontFamily="sans-serif-black"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="350dp"
+        android:layout_height="120dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        >
+
+        <Button
+            android:id="@+id/btnBagi"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            app:cornerRadius="0dp"
+            android:backgroundTint="@color/white"
+            android:text="/"
+            android:textColor="@color/blue"
+            android:textSize="70dp"
+            android:layout_gravity="left"
+            android:fontFamily="sans-serif-black"
+            />
+        <Button
+            android:id="@+id/btnKali"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            app:cornerRadius="0dp"
+            android:backgroundTint="@color/white"
+            android:text="x"
+            android:textColor="@color/blue"
+            android:textSize="70dp"
+            android:layout_marginStart="30dp"
+            android:fontFamily="sans-serif-black"
+            />
+    </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_backC"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:backgroundTint="@color/blue"
+            android:gravity="center"
+            android:text="KEMBALI"
+            android:textColor="@color/white"
+            android:fontFamily="sans-serif-black"
+            android:layout_marginTop="40dp"
+            />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Made by Bayu Adi Setyawan"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="20dp"
+        />
+
+</LinearLayout>

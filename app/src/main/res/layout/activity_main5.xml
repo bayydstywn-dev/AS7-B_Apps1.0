@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@drawable/wp_awan"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60sp"
+        android:text="HYPERLINK"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:background="@color/white"
+        android:fontFamily="sans-serif-black"
+        android:textSize="30sp"
+        android:textColor="@color/blue"
+        />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp">
+
+        <TextView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:textColor="@color/white"
+            android:text="Link"
+            android:background="@color/blue"
+            android:gravity="center"
+            android:fontFamily="sans-serif-black"/>
+
+        <EditText
+            android:id="@+id/linkText"
+            android:background="@color/white"
+            android:layout_width="220dp"
+            android:layout_height="50dp"
+            android:hint="Masukkan Link URL.."
+            android:textSize="15sp"
+            android:textColorHint="@color/blue"
+            android:layout_gravity="center"
+            android:gravity="center"
+            />
+        <Button
+            android:id="@+id/btn_Link"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            app:cornerRadius="0dp"
+            android:layout_marginStart="10dp"
+            android:backgroundTint="@color/white"
+            android:text="GO!"
+            android:textColor="@color/blue"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginTop="5dp">
+
+        <TextView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:textColor="@color/white"
+            android:text="Maps"
+            android:background="@color/blue"
+            android:gravity="center"
+            android:fontFamily="sans-serif-black"/>
+
+        <EditText
+            android:id="@+id/linkMaps"
+            android:background="@color/white"
+            android:layout_width="220dp"
+            android:layout_height="50dp"
+            android:hint="Masukkan Alamat Tujuan.."
+            android:textSize="15sp"
+            android:textColorHint="@color/blue"
+            android:layout_gravity="center"
+            android:gravity="center"
+            />
+        <Button
+            android:id="@+id/btn_Maps"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            app:cornerRadius="0dp"
+            android:layout_marginStart="10dp"
+            android:backgroundTint="@color/white"
+            android:text="GO!"
+            android:textColor="@color/blue"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginTop="5dp">
+
+        <TextView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:textColor="@color/white"
+            android:text="Text"
+            android:background="@color/blue"
+            android:gravity="center"
+            android:fontFamily="sans-serif-black"/>
+
+        <EditText
+            android:id="@+id/textText"
+            android:background="@color/white"
+            android:layout_width="220dp"
+            android:layout_height="50dp"
+            android:hint="Masukkan Text Anda.."
+            android:textSize="15sp"
+            android:textColorHint="@color/blue"
+            android:layout_gravity="center"
+            android:gravity="center"
+            />
+        <Button
+            android:id="@+id/btn_Text"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            app:cornerRadius="0dp"
+            android:layout_marginStart="10dp"
+            android:backgroundTint="@color/white"
+            android:text="GO!"
+            android:textColor="@color/blue"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="200dp">
+
+
+        <Button
+            android:id="@+id/btn_backHL"
+            android:layout_width="300dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="50dp"
+            android:backgroundTint="@color/blue"
+            android:gravity="center"
+            android:text="KEMBALI"
+            android:textColor="@color/white"
+            android:fontFamily="sans-serif-black"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Made by Bayu Adi Setyawan"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="80dp"
+        />
+
+
+</LinearLayout>

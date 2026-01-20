@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@drawable/wp_awan"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60sp"
+        android:text="BIODATA DIRI"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:background="@color/white"
+        android:fontFamily="sans-serif-black"
+        android:textSize="30sp"
+        android:textColor="@color/blue"
+        />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="50dp">
+
+      <ImageView
+          android:layout_width="200dp"
+          android:layout_height="200dp"
+          android:background="@drawable/bayprof"
+          />
+
+        <LinearLayout
+            android:layout_width="400dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="35dp">
+        <TextView
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:text="NAMA :"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_gravity="right"
+            android:background="@color/blue"
+            android:fontFamily="sans-serif"
+            android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:text="BAYU ADI SETYAWAN"
+                android:textColor="@color/blue"
+                android:gravity="center"
+                android:layout_gravity="left"
+                android:background="@color/white"
+                android:fontFamily="sans-serif-black"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="400dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="15dp">
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="KELAS :"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:layout_gravity="right"
+                android:background="@color/blue"
+                android:fontFamily="sans-serif"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:text="XI PPLG A/09"
+                android:textColor="@color/blue"
+                android:gravity="center"
+                android:layout_gravity="left"
+                android:background="@color/white"
+                android:fontFamily="sans-serif-black"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="400dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="15dp">
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="ASAL :"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:layout_gravity="right"
+                android:background="@color/blue"
+                android:fontFamily="sans-serif"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:text="SMK NEGERI 2 SKA"
+                android:textColor="@color/blue"
+                android:gravity="center"
+                android:layout_gravity="left"
+                android:background="@color/white"
+                android:fontFamily="sans-serif-black"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="400dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="15dp">
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:text="MOTTO :"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:layout_gravity="right"
+                android:background="@color/blue"
+                android:fontFamily="sans-serif"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:text="QS. AL INSYIRAH 6"
+                android:textColor="@color/blue"
+                android:gravity="center"
+                android:layout_gravity="left"
+                android:background="@color/white"
+                android:fontFamily="sans-serif-black"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_backB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:backgroundTint="@color/white"
+        android:text="KEMBALI"
+        android:textColor="@color/blue"
+        android:fontFamily="sans-serif-black"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Made by Bayu Adi Setyawan"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="20dp"
+        />
+
+
+</LinearLayout>
